@@ -4,6 +4,11 @@
 
 Built on top of Scikit-learn, it abstracts away repetitive tasks like `train_test_split`, `fit`, and `predict`. With just one line of code, you can train a model, run diagnostic checks, and generate beautiful, presentation-ready visualizations.
 
+## Installation
+
+```bash
+pip install mlql
+```
 ## Features
 
 - **One-Line Analysis:** Just pass your features and target; MLQL handles the rest.
